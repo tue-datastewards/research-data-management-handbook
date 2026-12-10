@@ -54,7 +54,7 @@ _What if researchers could innovate, test ideas, and develop AI solutions withou
 #### 25 February
 
 **One gateway, many models: centralized AI model access in research with TU/e's AI Gateway**<br/>
-_For teams that already call AI models through APIs in their code, tools, or research workflows (or are interested to do so). In this session, Simona Vinitor, DevOps Engineer at the Research Tooling team, introduces TU/e's AI gateway, a single, centrally managed endpoint for many models, both commercial and local hosted, behind one consistent API. It also comes with built-in reliability, guardrails, cost controls, and observability. Learn what the service offers and how you can get access. Aimed at researchers with programming experience._
+_For teams that already call AI models through APIs in their code, tools, or research workflows (or are interested to do so). In this session, Simona Vinitor, DevOps Engineer at the Research Tooling team at LIS, introduces TU/e's AI gateway, a single, centrally managed endpoint for many models, both commercial and local hosted, behind one consistent API. It also comes with built-in reliability, guardrails, cost controls, and observability. Learn what the service offers and how you can get access. Aimed at researchers with programming experience._
 
 #### 25 March
 
@@ -63,7 +63,7 @@ _Many papers say "data available upon request". What if you reserve the DOI firs
 
 #### 29 April
 
-**A guided tour of the TU/e DMP template: updates and key questions revisited**
+**A guided tour of the TU/e DMP template: updates and key questions revisited**<br/>
 _When you start a new project, the Data Management Plan (DMP) is where good data practices begin. To make writing one easier, TU/e offers its own DMP template, which evolves with researchers' feedback and funder requirements. In this session, Neda Norouzi, data steward at BmE (and former researcher), will take you on a guided tour of the updated TU/e DMP template. Neda will highlight the new features and changes along the way. The tour will also revisit some of the template's key questions, especially those that are often misunderstood, and explain what they are really asking and what answers can look like. Join us for a practical walkthrough and bring your own DMP questions._
 
 #### 27 May

@@ -71,7 +71,7 @@ _When you start a new project, the Data Management Plan (DMP) is where good data
 **How much do research data management and open science really count in personal grant proposals?**<br/>
 _Funders increasingly expect applicants to show how they will manage, share and preserve their research data. But how much weight do these sections carry, and how do you write them convincingly without losing valuable space and time? In this session, Angela Aleksovska, personal grant advisor at TU/e (and former researcher and data steward), will share insights from supporting researchers in preparing personal grant proposals. Angela will talk about how a well-thought-out data plan can strengthen a proposal, what reviewers look for, how to keep it concise, and which common pitfalls to avoid. Join us for practical tips, real examples, and an open discussion on turning research data management from an obligation into an asset._
 
-#### June
+#### 24 June
 
 **FAIR data made simple: how the FAIR Data Clinic turns compliance into research impact**<br/>
 _In the indispensable field of Open Science, "FAIR" is often perceived as a complex administrative hurdle rather than a research catalyst. This session introduces the FAIR principle and the TU/e FAIR Data Clinic, a practical, researcher-facing service designed to strip away the friction of making your data FAIR and ready to be effectively re-used. We move beyond theoretical checklists to provide concrete solutions and inputs, evaluating your datasets, code, and documentation in real-time.<br/>

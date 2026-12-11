@@ -49,12 +49,12 @@ Each session features a quick 15-minute talk or demo, followed by a 15-minute ch
 #### 28 January
 
 **From sensitive data to scientific impact: unlocking research with synthetic data**<br/>
-_What if researchers could innovate, test ideas, and develop AI solutions without direct access to sensitive personal data? In this session, we explore how synthetic data is helping TU/e researchers overcome barriers related to privacy, data access, and compliance while maintaining scientific value. Freek J.A. Relouw, PhD at Biomedical Engineering, Computational Biology will share his firsthand experience using synthetic data to accelerate collaboration with students and enable data-driven research._
+_What if researchers could innovate, test ideas, and develop AI solutions without direct access to sensitive personal data? In this session, we explore how synthetic data is helping TU/e researchers overcome barriers related to privacy, data access, and compliance while maintaining scientific value. Freek J.A. Relouw, PhD at BmE in Computational Biology, will share his firsthand experience using synthetic data to accelerate collaboration with students and enable data-driven research._
 
 #### 25 February
 
-**One gateway, many models: centralized AI model access in research with TU/e's AI Gateway**<br/>
-_For teams that already call AI models through APIs in their code, tools, or research workflows (or are interested to do so). In this session, Simona Vinitor, DevOps Engineer at the Research Tooling team at LIS, introduces TU/e's AI gateway, a single, centrally managed endpoint for many models, both commercial and local hosted, behind one consistent API. It also comes with built-in reliability, guardrails, cost controls, and observability. Learn what the service offers and how you can get access. Aimed at researchers with programming experience._
+**One gateway, many models: centralized AI model access with TU/e's AI Gateway**<br/>
+_For teams that already call AI models through APIs in their code, tools, or research workflows (or are interested to do so). In this session, Simona Vinitor, DevOps Engineer at LIS, introduces TU/e's AI gateway, a single, centrally managed endpoint for many models, both commercial and local hosted, behind one consistent API. It also comes with built-in reliability, guardrails, cost controls, and observability. Learn what the service offers and how you can get access. Aimed at researchers with programming experience._
 
 #### 25 March
 
@@ -64,12 +64,12 @@ _Many papers say "data available upon request". What if you reserve the DOI firs
 #### 29 April
 
 **A guided tour of the TU/e DMP template: updates and key questions revisited**<br/>
-_When you start a new project, the Data Management Plan (DMP) is where good data practices begin. To make writing one easier, TU/e offers its own DMP template, which evolves with researchers' feedback and funder requirements. In this session, Neda Norouzi, data steward at BmE (and former researcher), will take you on a guided tour of the updated TU/e DMP template. Neda will highlight the new features and changes along the way. The tour will also revisit some of the template's key questions, especially those that are often misunderstood, and explain what they are really asking and what answers can look like. Join us for a practical walkthrough and bring your own DMP questions._
+_When you start a new project, the Data Management Plan (DMP) is where good data practices begin. To make writing one easier, TU/e offers its own DMP template, which evolves with researchers' feedback and funder requirements. In this session, Neda Norouzi, data steward at BmE, will take you on a guided tour of the updated TU/e DMP template. Neda will highlight the new features and changes along the way. The tour will also revisit some of the template's key questions, especially those that are often misunderstood, and explain what they are really asking and what answers can look like. Join us for a practical walkthrough and bring your own DMP questions._
 
 #### 27 May
 
-**How much do research data management and open science really count in personal grant proposals?**<br/>
-_Funders increasingly expect applicants to show how they will manage, share and preserve their research data. But how much weight do these sections carry, and how do you write them convincingly without losing valuable space and time? In this session, Angela Aleksovska, personal grant advisor at TU/e (and former researcher and data steward), will share insights from supporting researchers in preparing personal grant proposals. Angela will talk about how a well-thought-out data plan can strengthen a proposal, what reviewers look for, how to keep it concise, and which common pitfalls to avoid. Join us for practical tips, real examples, and an open discussion on turning research data management from an obligation into an asset._
+**How much do research data management and open science count in personal grant proposals?**<br/>
+_Funders increasingly expect applicants to show how they will manage, share and preserve their research data. But how much weight do these sections carry, and how do you write them convincingly without losing valuable space and time? In this session, Angela Aleksovska, personal grant advisor at TU/e, will share insights from supporting researchers in preparing personal grant proposals. Angela will talk about how a well-thought-out data plan can strengthen a proposal, what reviewers look for, how to keep it concise, and which common pitfalls to avoid. Join us for practical tips, real examples, and an open discussion on turning research data management from an obligation into an asset._
 
 #### 24 June
 

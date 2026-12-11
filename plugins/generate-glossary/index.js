@@ -62,7 +62,7 @@ async function fetchDefinitions(terms) {
     console.warn(
       `[generate-glossary] Failed to fetch definitions from SPARQL endpoint: ${error.message}`,
     );
-    return {};
+    return { definitions: {}, labels: {} };
   }
 }
 
@@ -98,7 +98,7 @@ module.exports = function pluginGenerateGlossary(context, options) {
       glossaryTerms.sort((a, b) => a.term.localeCompare(b.term));
 
       console.info(`[generate-glossary] Fetching definitions from CODATA SPARQL endpoint...`);
-      const { definitions, labels } = await fetchDefinitions(glossaryTerms);
+      const { definitions = {}, labels = {} } = await fetchDefinitions(glossaryTerms);
 
       for (const term of glossaryTerms) {
         term.codataDefinition = definitions[term.codata_uri] || null;

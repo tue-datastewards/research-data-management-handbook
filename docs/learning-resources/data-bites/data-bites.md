@@ -49,7 +49,7 @@ Each session features a quick 15-minute talk or demo, followed by a 15-minute ch
 #### 28 January
 
 **From sensitive data to scientific impact: unlocking research with synthetic data**<br/>
-_What if researchers could innovate, test ideas, and develop AI solutions without direct access to sensitive personal data? In this session, we explore how synthetic data is helping TU/e researchers overcome barriers related to privacy, data access, and compliance while maintaining scientific value. Freek J.A. Relouw, PhD at BmE, Computational Biology will share his firsthand experience using synthetic data to accelerate collaboration with students and enable data-driven research._
+_What if researchers could innovate, test ideas, and develop AI solutions without direct access to sensitive personal data? In this session, we explore how synthetic data is helping TU/e researchers overcome barriers related to privacy, data access, and compliance while maintaining scientific value. Freek J.A. Relouw, PhD at BmE in Computational Biology, will share his firsthand experience using synthetic data to accelerate collaboration with students and enable data-driven research._
 
 #### 25 February
 

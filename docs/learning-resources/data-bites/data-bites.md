@@ -68,7 +68,7 @@ _When you start a new project, the Data Management Plan (DMP) is where good data
 
 #### 27 May
 
-**How much do research data management and open science really count in personal grant proposals?**<br/>
+**How much do research data management and open science count in personal grant proposals?**<br/>
 _Funders increasingly expect applicants to show how they will manage, share and preserve their research data. But how much weight do these sections carry, and how do you write them convincingly without losing valuable space and time? In this session, Angela Aleksovska, personal grant advisor at TU/e, will share insights from supporting researchers in preparing personal grant proposals. Angela will talk about how a well-thought-out data plan can strengthen a proposal, what reviewers look for, how to keep it concise, and which common pitfalls to avoid. Join us for practical tips, real examples, and an open discussion on turning research data management from an obligation into an asset._
 
 #### 24 June
